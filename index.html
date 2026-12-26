@@ -1,0 +1,337 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>厂厂通 · 招聘与口碑</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#13294b;font:15px/1.6 "Microsoft YaHei",sans-serif;--b:#165ef0;--g:#008969;--m:#61738e}button,input,select,textarea{font:inherit;color:inherit;background:white;border:0;border-radius:9px;padding:9px 14px;cursor:pointer}input,select,textarea{border:1px solid #dae3f0;min-width:0}input,textarea{cursor:text}button{background:transparent}button:hover{color:var(--b);background:#edf4ff}svg.i{width:20px;height:20px;vertical-align:-5px;margin-right:6px}header{background:white;border-bottom:1px solid #e6ebf4}main,.wrap{width:min(1110px,93%);margin:auto}.wrap,.row,nav,.line,.flex{display:flex;align-items:center;gap:12px}.wrap,.row{justify-content:space-between}.wrap{height:74px}.brand{font-size:24px;letter-spacing:1px;font-weight:900;display:flex;gap:9px;align-items:center;padding:0}.brand svg{width:38px}nav button{font-weight:600;font-size:16px;padding:12px 20px}nav button.active,.active{color:var(--b);background:#eaf2ff}.muted,small{color:var(--m);font-size:13px}main{padding:24px 0 80px}.hero{background:linear-gradient(112deg,#e0eeff,#cee5ff);border-radius:20px;position:relative;overflow:hidden;margin-bottom:24px}.art{position:absolute;right:0;bottom:0;height:100%;max-width:51%}.intro{position:relative;width:58%;padding:28px 0 26px 34px}h1,h2,h3,p{margin:0}h1{font-size:29px}h2{font-size:20px}h3{font-size:18px}.search{padding:5px;background:white;border-radius:13px;display:flex;margin:15px 0 12px;box-shadow:0 5px 18px #3775b418;align-items:center}.search input{flex:1;border:0;width:0;padding-left:6px}.search select{border:0;border-right:1px solid #dde4ef;border-radius:0;padding:5px}.search .i{margin-left:13px;color:#7990ae}.primary,.primary:hover{background:var(--b);color:white;padding:10px 25px}.primary:hover{background:#1049c9}.hot button{padding:2px 10px;color:#355579;font-size:14px}.grid{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:22px}.card,section{background:white;border:1px solid #e6ecf5;border-radius:16px;margin-bottom:14px;padding:21px 24px;box-shadow:0 3px 9px #28527b04}.card{cursor:pointer;transition:.15s}.card:hover{border-color:#afcbfc;box-shadow:0 6px 18px #2455950b}.tabs{margin:0 0 14px;display:flex;gap:18px;align-items:center}.tabs button{font-size:17px;padding:5px 2px;color:var(--m)}.tabs .chosen{font-weight:bold;color:var(--b);position:relative}.chosen:after{content:"";position:absolute;bottom:-3px;left:25%;width:50%;height:3px;background:var(--b);border-radius:2px}.tabs .filter{margin-left:auto;font-size:14px;color:#324e75}.salary{color:var(--b);font-weight:bold;font-size:20px;white-space:nowrap}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0 16px}.tag,.green,.badge{font-size:13px;background:#f2f5fa;color:#516580;padding:3px 9px;border-radius:6px}.green{color:var(--g);background:#e6f8f1}.badge{background:#eaf2ff;color:var(--b)}.foot{border-top:1px solid #edf0f6;padding-top:14px}.logo{background:var(--c);color:white;border-radius:10px;width:39px;height:39px;display:inline-grid;place-items:center;flex:none}.logo svg{width:29px}.star{color:#cf7600;font-weight:bold}.link{color:var(--b);padding:4px;font-size:14px}.rank{width:100%;padding:12px 0;text-align:left}.rank em{font:bold italic 17px Arial;color:#91a2ba;width:14px}.rank:nth-child(-n+4) em{color:#f08b36}.grow{flex:1}.tool{display:block;text-align:left;width:100%;padding:12px 0}.tool .i{color:var(--b)}.tool small{display:block;margin-left:26px}.stack>*+*{margin-top:14px}.stack label{display:block}.stack input,.stack textarea,.stack select{display:block;width:100%;margin-top:5px}.stack .row{flex-wrap:wrap}.stack p{white-space:pre-line;overflow-wrap:anywhere}.note{background:#f2f7ff;border-radius:12px;padding:14px}.box{padding:15px 0;border-top:1px solid #e4eaf2}.box button{padding:5px}.flex{flex-wrap:wrap;gap:8px}.side section{padding:19px 20px}.sub{margin-top:5px;color:var(--m);font-size:14px}dialog{border:none;padding:22px;border-radius:20px;color:inherit;width:min(510px,96vw);max-height:90dvh}dialog::backdrop{background:#0b203d66}body:has(dialog[open]){overflow:hidden}.close{font-size:24px;padding:0 9px}.empty{text-align:center;padding:34px}.mine{background:#e3eeff;margin-left:15%;padding:12px;border-radius:12px}.chat{max-height:38vh;overflow:auto}.chat p{margin-bottom:10px}.plain{padding:0;text-align:left}.wide{width:100%}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr;gap:12px}nav button{padding:9px}.intro{width:65%}}
+@media(max-width:720px){body{font-size:14px}.wrap{height:57px}.brand{font-size:20px}.brand svg{width:31px}nav{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #dee6f1;z-index:3;gap:0;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}nav button{flex:1;padding:4px 0;font-size:12px;color:#62748a}nav button.active{background:white}nav .i{display:block;margin:0 auto 2px;width:23px;height:23px}main{padding-top:12px;padding-bottom:90px}.intro{padding:17px 13px 13px;width:100%}.art{height:122px;top:-13px;right:-12px;max-width:60%}h1{font-size:22px}h2{font-size:17px}h3{font-size:16px}.search{margin:18px 0 8px;padding:4px}.search .i{display:none}.search input{font-size:13px;padding:6px}.primary,.primary:hover{padding:8px 13px}.hot button{padding:2px 5px;font-size:12px}.hero{margin-bottom:13px}.card,section,.side section{padding:15px 13px;margin-bottom:10px}.salary{font-size:16px}.tabs{gap:15px;margin-bottom:11px}.tabs button{font-size:15px}.tabs .filter{font-size:13px}.row,.line{gap:7px}.tag,.green,.badge,small,.muted,.sub{font-size:12px}.tag,.green,.badge{padding:3px 6px}.side{display:block}.tags{gap:5px;margin:10px 0 12px}.logo{width:34px;height:34px}.foot{padding-top:11px}.foot b{font-size:13px}.foot .primary{font-size:13px;padding:8px 10px}.grid{gap:4px}.card h3{max-width:60%}.link{font-size:13px}dialog{padding:16px}.wrap small{font-size:11px}}
+</style><style>
+:root{color-scheme:light}body{--b:#161b1a;--g:#237051;--m:#59635f;background:#f6f7f4;color:#191e1b;font-family:Inter,"Microsoft YaHei",system-ui,sans-serif}.wrap,main{width:min(1150px,92%)}header{border-color:#e8ebe5}.wrap{height:73px}.brand{letter-spacing:-.04em}.brand svg{width:35px}.head-actions{display:flex;align-items:center;gap:12px}.demo{color:#57625b;font-size:11px}.lang{border:1px solid #dce2d8;white-space:nowrap;padding:6px 10px;font-size:13px}.lang:hover,button:hover{background:#edf0ea;color:#152c22}nav button{border-radius:40px;padding:8px 16px}nav button.active,.active{background:#eef1ec;color:#17231b}.hero{background:#16261f;color:#f6fff7;min-height:230px;border-radius:28px;margin-bottom:28px;isolation:isolate}.intro{padding:30px 0 26px 34px;width:63%}h1{font-size:clamp(35px,5vw,66px);letter-spacing:-.055em;line-height:1.08;font-weight:800}h2,h3{letter-spacing:-.025em}.search{box-shadow:none;color:#17231b}.search select{max-width:35%}.hot small{color:#bdcfc1}.hot button{color:#e0eee2}.hot button:hover{color:#17231b}.primary,.primary:hover{background:#191f1b;color:#fff}.primary:hover{background:#355142}.search .primary{background:#dfff91;color:#19291d}.card,section{border-color:#e5e9e0;border-radius:19px;box-shadow:none}.card:hover{border-color:#9db9a5;box-shadow:none}.tag,.badge{background:#f0f2ed;color:#3c4c41}.green{background:#e6f3e8;color:#1d6447}.salary{color:#1a5940}.chosen:after{background:#559874}.star{color:#8c5312}.link{color:#245b42}.rights-card{background:#e9f2e8;border-color:#dce9dc}.rights-card p{margin:8px 0 13px;color:#355242;font-size:13px}.rights-card .primary{padding:7px 13px;font-size:13px}.mark-art{position:absolute;z-index:-1;right:2%;top:0;width:38%;height:100%;overflow:hidden;background:radial-gradient(ellipse at center,#3d624e,transparent 70%)}.mark-art span{position:absolute;display:block;left:50%;top:50%;width:145px;height:145px;border-left:30px solid #dfff91;border-top:30px solid #dfff91;transform:translate(-65%,-32%) skew(-14deg) rotate(15deg);border-top-left-radius:15px}.mark-art span+span{border-color:#81ad92;transform:translate(-33%,-58%) skew(-14deg) rotate(15deg);z-index:-1}.count{font-variant-numeric:tabular-nums}.layout-label{margin-bottom:10px}.note,.mine{background:#edf4ee}.foot{border-color:#eff2ed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #277e53;outline-offset:3px}
+@media(max-width:720px){.wrap{height:58px}.brand svg{width:27px}.head-actions{gap:7px}.hero{min-height:164px;border-radius:19px;margin-bottom:12px}.intro{width:100%;padding:16px 13px 10px}.mark-art{right:1%;width:43%;opacity:.6}.mark-art span{width:85px;height:85px;border-width:18px}.grid .side{display:contents}.directory .side section:first-child{order:-3}.directory .rights-card{order:-2}.grid .side section{margin-bottom:11px}nav button{border-radius:10px;padding:4px 0}nav button.active{background:#eaf1e9}.card{border-radius:15px}.line.rank{gap:8px}.demo{font-size:10px}.lang{padding:4px 8px}}
+</style>
+
+<header><div class="wrap"><button class="brand" onclick="go(0)"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#193429"/><path d="M10 29V15h14m-5 10V10h12" fill="none" stroke="#dfff91" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="brand-name">厂厂通</span></button><nav></nav><div class="head-actions"><span class="demo">演示数据</span><button class="lang" onclick="switchLanguage()">EN</button></div></div></header>
+<main></main><dialog><div class="row"><h2 id="title"></h2><button class="close" aria-label="关闭" onclick="dlg.close()">×</button></div><div class="stack" id="bodybox"></div></dialog>
+<template id="heroArt"><div class="mark-art" aria-hidden="true"><span></span><span></span></div></template>
+<script>
+const $=s=>document.querySelector(s),dlg=$('dialog'),main=$('main'),pages=['首页','工厂','中介','消息','我的'],icons=['M3 10L12 3l9 7v11h-6v-7H9v7H3Z','M3 21V5h4v8l7-5v5l7-5v13ZM7 17h1m3 0h1m3 0h1','M12 2l9 4v6q0 6-9 10-9-4-9-10V6ZM8 12l3 3 5-6','M3 4h18v14H9l-6 4ZM8 10h8m-8 4h5','M4 21a8 8 0 0116 0M17 8a5 5 0 11-10 0 5 5 0 1110 0','M16 16l6 6M18 10a8 8 0 11-16 0 8 8 0 1116 0','M3 6h18M6 12h12M9 18h6','M5 3h14v18H5ZM9 8h6m-6 4h1m4 0h1m-6 4h1m4 0h1','M12 3L2 21h20ZM12 10v4m0 3v.1','M6 3h12v18l-6-4-6 4Z']
+const I=i=>'<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[i]+'"/></svg>'
+const data=[
+['电子厂组装工','苏州','工业园区','星澜电子','青禾人力',26,4.9,4.8,'长白班','坐班','包吃住','组装电子零件，入职培训半天','流水线节奏中等，车间有空调，宿舍四人间。','入职前发了扣费清单，工资按约定到账。'],
+['新能源电池质检员','无锡','新吴区','远川新能源','诚桥劳务',29,4.7,4.9,'两班倒','可预支','免费班车','电池外观检测与记录','需要站立，夜班有轮休，食堂选择多。','班车接送准时，夜班安排提前说明。'],
+['食品厂包装工','苏州','吴中区','麦屿食品','向阳职介',23,4.6,4.7,'长白班','包吃住','无需经验','分装、封口、检查标签','旺季比较忙，车间偏冷，宿舍离厂近。','面试有人带队，回复稍慢。'],
+['汽车配件装配工','上海','嘉定区','锐途汽配','安途人力',31,4.8,4.6,'两班倒','包工作餐','免费班车','小型零件装配与复核','工作强度较高，有防护用品，午餐不错。','提前解释了补贴条件和发薪日。'],
+['仓库分拣员','东莞','长安镇','云港物流','同路劳务',25,4.5,4.5,'长白班','计时工','可预支','扫码、打包、分区上架','走动很多，仓库通风一般，住宿自理。','实际班次和招聘页一致。'],
+['手机厂测试员','深圳','龙华区','简芯科技','明舟人力',28,4.8,4.8,'坐班','两班倒','包吃住','测试屏幕和按键','重复操作较多，环境干净，宿舍六人间。','报到流程清楚，食宿说明详细。']]
+const all=data.map((_,i)=>i),colors=['#2465ed','#08a388','#ef8b35','#5367c7','#248dbe','#805dc9'],logo=i=>'<span class="logo" style="--c:'+colors[i]+'"><svg viewBox="0 0 32 32" fill="white">'+['<path d="M16 2l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/>','<path d="M4 24L14 6h6L10 24Zm10 0 7-13 7 13Z"/>','<circle cx="11" cy="16" r="8"/><circle opacity=".6" cx="21" cy="16" r="8"/>','<path d="M4 8h22L14 16h14L8 26l5-8H4Z"/>','<path d="M4 9l12-6 12 6-12 6Zm0 4 12 6 12-6v6l-12 7-12-7Z"/>','<path d="M5 5h9v9H5zm13 0h9v9h-9zM5 18h9v9H5zm13 0h9v9h-9z"/>'][i]+'</svg></span>'
+let page=0,q='',city='全国',tab=0,shift='',min=0,S={fav:[],chat:{},terms:[],reviews:[],cases:[]}
+try{Object.assign(S,JSON.parse(localStorage.cct1||'{}'))}catch{}
+function save(){try{localStorage.cct1=JSON.stringify(S)}catch{}}
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const btn=(label,action,cls='link')=>'<button class="'+cls+'" onclick="'+action+'">'+label+'</button>',rate=n=>'<span class="star">★ '+n+'</span>',opts=(a,v)=>a.map(x=>'<option '+(x==v?'selected':'')+'>'+x+'</option>').join('')
+const english = `
+通过平台签订的劳动合同可申请平台保障（演示）|Employment contracts signed through the platform qualify for support (demo).
+提交材料 → 平台核实 → 双方申诉 → 复核与处理|File evidence → Review → Appeal → Resolution
+保证金为模拟展示，不收款、不受理真实投诉。|Demo deposits and claims
+本机草稿 · 未签署|Local copy · Unsigned
+模拟保证金 ¥50,000 · 已缴|Sample deposit · ¥50,000
+资质、保证金均为演示，不提供实际赔付。|
+未核验 · 仅本机|Unverified · Local
+本机草稿 · 未签署|Local draft · Unsigned
+关键词自查|Keyword check
+未核验点评不计入榜单。|Unverified reviews are excluded from rankings.
+模拟会话 · 不会发送给真实中介|Demo conversations
+交互原型 · 全部为模拟数据|Demo
+求职者 · 本机体验账号|Local demo account
+已入职 · 示例点评|Sample worker review
+匿名工友 · 已入职（模拟）|Anonymous · Sample worker review
+我的点评 · 未核验 · 仅本机|My review · Unverified · Local
+工友反馈时薪|Reported pay
+保底|Base pay
+中介口碑榜|Top agencies
+投诉举报 · 模拟|Report · Demo
+查看保障流程与投诉记录|Review claims
+生成本机投诉记录|Save complaint
+咨询岗位待遇|Ask about this job
+按奖励条件预计|With eligible bonus
+仅按输入项估算，未单独计算加班费及税费。|Estimate excludes overtime and taxes.
+请检查输入，实际工时需大于零|Enter valid amounts and positive hours.
+请勿填写个人信息。|Omit personal information.
+描述经过，请勿输入个人信息|Describe the issue
+提交投诉|File a complaint
+选择投诉对象|Choose who to report
+投诉进度|Claim status
+工厂口碑榜|Top factories
+中介口碑榜|Top agencies
+工厂口碑|Factory reviews
+中介口碑|Agency reviews
+已核验|Verified
+资质已核验|License checked
+模拟资质核验通过|License checked · Demo
+保证金已缴|Deposit posted
+薪资明细|Pay breakdown
+电子厂组装工|Electronics assembler
+新能源电池质检员|Battery quality inspector
+食品厂包装工|Food packer
+汽车配件装配工|Auto parts assembler
+仓库分拣员|Warehouse sorter
+手机厂测试员|Phone tester
+星澜电子|Xinglan Electronics
+远川新能源|Yuanchuan Energy
+麦屿食品|Maiyu Foods
+锐途汽配|Ruitu Auto Parts
+云港物流|Yungang Logistics
+简芯科技|Jianxin Technology
+青禾人力|Qinghe Staffing
+诚桥劳务|Chengqiao Staffing
+向阳职介|Xiangyang Careers
+安途人力|Antu Staffing
+同路劳务|Tonglu Staffing
+明舟人力|Mingzhou Staffing
+苏州|Suzhou
+无锡|Wuxi
+上海|Shanghai
+东莞|Dongguan
+深圳|Shenzhen
+工业园区|Industrial Park
+新吴区|Xinwu
+吴中区|Wuzhong
+嘉定区|Jiading
+长安镇|Chang'an
+龙华区|Longhua
+组装电子零件，入职培训半天|Assemble components. Half-day onboarding.
+电池外观检测与记录|Inspect batteries and record results.
+分装、封口、检查标签|Pack, seal and check labels.
+小型零件装配与复核|Assemble and check small parts.
+扫码、打包、分区上架|Scan, pack and shelve items.
+测试屏幕和按键|Test screens and buttons.
+流水线节奏中等，车间有空调，宿舍四人间。|Moderate pace, air conditioning and four-person rooms.
+入职前发了扣费清单，工资按约定到账。|I got a list of deductions before starting. Pay matched the offer.
+需要站立，夜班有轮休，食堂选择多。|Standing work, night-shift breaks and good cafeteria options.
+班车接送准时，夜班安排提前说明。|Shuttle was on time and night shifts were explained upfront.
+旺季比较忙，车间偏冷，宿舍离厂近。|Busy in peak season, cold shop floor, dorms nearby.
+面试有人带队，回复稍慢。|Staff guided the interview. Replies took a while.
+工作强度较高，有防护用品，午餐不错。|Demanding work, protective gear provided and good lunches.
+提前解释了补贴条件和发薪日。|They explained bonus rules and payday upfront.
+走动很多，仓库通风一般，住宿自理。|Lots of walking, average ventilation and no housing.
+实际班次和招聘页一致。|The shifts matched the listing.
+重复操作较多，环境干净，宿舍六人间。|Repetitive tasks, clean workplace and six-person rooms.
+报到流程清楚，食宿说明详细。|Clear onboarding and detailed information on meals and rooms.
+搜索岗位、工厂、中介|Search jobs, factories, agencies
+最低广告时薪（元）|Minimum advertised hourly pay
+清除条件|Clear filters
+暂无匹配结果|No results
+查看全部|See all
+推荐岗位|Recommended
+工资怎么算？|How is pay calculated?
+食宿收费吗？|Are meals and housing free?
+模拟回复：请在入职前逐项核实书面待遇。|Demo reply: Review the written offer before starting.
+你好，这个岗位含奖励每小时|Hi! With the bonus, this job pays ¥
+元。想了解哪项待遇？|/hr. What would you like to check?
+住宿自理，请确认具体费用。|Housing is self-funded. Confirm the cost with the agency.
+食宿免费。|Meals and housing are free.
+住宿自理。|Housing is self-funded.
+入职待遇核对单|Offer summary
+保存到我的待遇单|Save offer summary
+反馈待遇不符|Report a pay discrepancy
+补充记录|Notes
+例如：请进一步核实加班费|Overtime rate to confirm
+每月 15 日发上月工资。|Payday is the 15th of the following month.
+待核对：签约主体、加班费、社保、离职结算。|Confirm: employer, overtime, social insurance and final pay.
+元/小时，月满|/hr. At
+计薪小时另奖|paid hours per month, add ¥
+元/小时，未满无奖励。|/hr. Below threshold: no bonus.
+满 200 计薪小时享奖励|Bonus at 200 paid hours
+尚未保存待遇单|No saved offers
+我的待遇单|Saved offers
+待遇单（未签署）|Unsigned offers
+沟通过的岗位|Job conversations
+收藏岗位|Saved jobs
+未签署|Unsigned
+我的求职|My activity
+我的点评|My reviews
+我的投诉|My complaints
+投诉记录|Complaints
+本机记录 · 未提交|Local draft
+暂无记录|No records
+从岗位详情发起反馈|Browse jobs
+投诉举报|Report
+投诉工厂|Report factory
+投诉中介|Report agency
+反馈对象|Report about
+问题类型|Reason
+待遇不符|Offer discrepancy
+违规收费线索|Suspected improper fees
+虚假招聘|Misleading listing
+工作环境|Workplace conditions
+其他|Other
+工时、强度、车间、食宿、实发工资|Hours, workload, facilities, meals, housing and actual pay
+承诺是否兑现、收费、服务态度、纠纷处理|Promises, fees, support and dispute handling
+保存本机点评|Save review locally
+亲身经历|Your experience
+综合评分|Rating
+已收藏|Saved
+收藏|Save
+评分排行|Rankings
+立即沟通|Chat
+核对待遇|Review offer
+核对待遇单|Review offer
+对接中介|Staffing agency
+工友点评|Worker reviews
+区块链存证（拟上线）：工厂与中介评价的原始版本可核验，未经记录的修改可被发现。|Blockchain verification (planned): Verify the original version of factory and agency reviews and detect unrecorded edits.
+写点评|Add review
+查看岗位|View job
+试算工资|Estimate pay
+工资计算器|Pay calculator
+工资试算|Pay estimate
+保底时薪|Base hourly rate
+每小时奖励|Hourly bonus
+计薪小时|Paid hours
+实际工作小时|Hours worked
+总扣费（元）|Deductions (CNY)
+保底扣费后|Base pay after deductions
+折合|Effective rate
+（含奖）| (incl. bonus)
+招聘风险自查|Job ad checks
+粘贴脱敏招聘文案|Paste a redacted listing
+入职先交押金，满勤返费|Upfront deposit, refunded for perfect attendance
+检查关键词|Check wording
+关键词自查|Keyword check
+核实收费主体和用途，谨慎转账。|Check who charges the fee and why.
+确认是否扣留证件。|Check whether the recruiter retains ID documents.
+确认奖励门槛及离职结算。|Check bonus eligibility and final pay.
+未匹配已知关键词，仍需核实。|No keyword matches. Verify the offer.
+求职工具|Tools
+权益中心|Worker support
+拟议流程|Review process
+模拟聊天|Demo chat
+查看聊天记录|Open conversation
+仅本机模拟|Local demo
+长白班|Day shift
+两班倒|Rotating shifts
+坐班|Seated work
+包吃住|Meals and rooms
+包工作餐|Meals included
+免费班车|Free shuttle
+可预支|Pay advance
+无需经验|No experience required
+计时工|Hourly work
+找工作|Find a job
+好中介|Top agencies
+高时薪|Highest pay
+岗位筛选|Job filters
+已筛选|Filters on
+筛选|Filter
+不限|Any
+质检|Inspection
+班次|Shift
+全国|All cities
+热门|Popular
+搜索|Search
+全部|View all
+共|Total
+家|companies
+每日|Daily
+小时|hrs
+示例|Sample
+元/小时| CNY/hr
+元| CNY
+分| pts
+应用|Apply filters
+发送|Send
+关闭|Close
+城市|City
+首页|Jobs
+工厂|Factories
+中介|Agencies
+消息|Inbox
+我的|Account
+`.trim().split('\n').map(line=>line.split('|')).sort((a,b)=>b[0].length-a[0].length)
+let language = 'zh'
+try { language = localStorage.cctLanguage || 'zh' } catch {}
+const requestedLanguage = new URLSearchParams(location.search).get('lang')
+if (requestedLanguage === 'en' || requestedLanguage === 'zh') language = requestedLanguage
+
+const translate = text => language === 'zh' ? text : text.replace(translationPattern, key => translations[key])
+const translations = Object.fromEntries(english)
+const translationPattern = new RegExp(english.map(([key])=>key.replace(/[.*+?^$${}()|[\]\\]/g,'\\$&')).join('|'),'g')
+function localize(root){
+ if(language==='zh')return
+ for(const element of root.querySelectorAll('option'))if(!element.hasAttribute('value'))element.value=element.textContent
+ for(const element of root.querySelectorAll('[placeholder],[aria-label]')){
+  for(const name of ['placeholder','aria-label'])if(element.hasAttribute(name))element.setAttribute(name,translate(element.getAttribute(name)))
+ }
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT)
+ while(walker.nextNode()){
+  const node=walker.currentNode
+  if(!node.parentElement.closest('[data-user]'))node.data=translate(node.data)
+ }
+}
+function switchLanguage(){
+ language=language==='zh'?'en':'zh'
+ if (new URLSearchParams(location.search).has('lang')) {
+  const url = new URL(location.href)
+  url.searchParams.set('lang', language)
+  history.replaceState(null, '', url)
+ }
+
+ try {localStorage.cctLanguage=language} catch {}
+ updateLanguage()
+ render()
+}
+function updateLanguage(){
+ document.documentElement.lang=language==='en'?'en':'zh-CN'
+ document.title=language==='en'?'ChangChangTong · Jobs and reviews':'厂厂通 · 招聘与口碑'
+ $('#brand-name').textContent=language==='en'?'ChangChangTong':'厂厂通'
+ $('.demo').textContent=language==='en'?'Demo':'演示数据'
+ $('.lang').textContent=language==='en'?'中文':'EN'
+ $('.lang').setAttribute('aria-label',language==='en'?'切换中文':'Switch to English')
+ $('.close').setAttribute('aria-label',translate('关闭'))
+}
+
+function modal(t,h){$('#title').textContent=t;$('#bodybox').innerHTML='<div></div>'+h;localize(dlg);if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+function go(n){page=n;tab=0;q='';city='全国';shift='';min=0;dlg.close();render();scrollTo(0,0)}
+function search(v){q=v.trim();render()}
+function card(i){let d=data[i];return '<article class="card" onclick="job('+i+')"><div class="row"><h3>'+btn(d[0],'event.stopPropagation();job('+i+')','plain')+'</h3><span class="salary">'+d[5]+' 元/小时</span></div><div class="sub">'+d[1]+' · '+d[2]+'　|　'+d[3]+'　'+rate(d[6])+'</div><div class="tags">'+d.slice(8,11).map(t=>'<span class="tag">'+t+'</span>').join('')+'<span class="green">薪资明细</span></div><div class="row foot"><div class="line">'+logo(i)+'<div><b>'+d[4]+'</b> <small style="color:var(--g)">✓ 已核验</small><br><small>中介 '+d[7]+' 分 · 保证金已缴</small></div></div>'+btn('立即沟通','event.stopPropagation();chat('+i+')','primary')+'</div></article>'}
+function entity(i,k,rank=false){let d=data[i];return btn((rank?'<em>'+rank+'</em>':'')+logo(i)+'<div class="grow"><b>'+d[k]+'</b><div class="muted">'+d[1]+' · '+(k==3?d[2]:'资质已核验')+'</div></div>'+rate(d[k+3]),'profile('+i+','+k+')','line rank')}
+const tools=()=>'<section><h3>求职工具</h3>'+btn(I(7)+'工资计算器','calc()','tool')+btn(I(8)+'招聘风险自查','check()','tool')+'</section>'
+function render(){
+$('nav').innerHTML=pages.map((x,i)=>btn(I(i)+x,'go('+i+')',page==i?'active':'')).join('')
+localize($('nav'))
+if(page>2){main.classList.remove('directory');personal();localize(main);return}
+let k=page+2,list=all.filter(i=>(city=='全国'||data[i][1]==city)&&[data[i].join(' '),translate(data[i].join(' '))].some(label=>label.toLowerCase().includes(q.toLowerCase()))&&(!shift||data[i].includes(shift))&&data[i][5]>=min)
+if(tab==1||page)list.sort((a,b)=>data[b][page?k+3:5]-data[a][page?k+3:5])
+if(tab==2)list.sort((a,b)=>data[b][7]-data[a][7])
+let top=all.slice().sort((a,b)=>data[b][6]-data[a][6]).slice(0,4)
+main.innerHTML='<div class="hero">'+$('#heroArt').innerHTML+'<div class="intro"><h1>'+['找工作','工厂口碑','中介口碑'][page]+'</h1><form class="search" onsubmit="event.preventDefault();search(this.elements.key.value)"><select aria-label="城市" onchange="city=this.value;render()">'+opts([...new Set(['全国',...data.map(d=>d[1])])],city)+'</select>'+I(5)+'<input name="key" aria-label="搜索" placeholder="搜索岗位、工厂、中介" value="'+esc(q)+'"><button class="primary">搜索</button></form><div class="hot"><small>热门</small>'+['长白班','包吃住','坐班','质检'].map(t=>btn(t,"search('"+t+"')",'')).join('')+'</div></div></div><div class="grid"><div>'+(page?'<div class="row tabs"><h3>评分排行</h3><small>共 '+list.length+' 家</small></div>':'<div class="tabs">'+['推荐岗位','高时薪','好中介'].map((t,i)=>btn(t,'tab='+i+';render()',tab==i?'chosen':'')).join('')+btn(I(6)+(shift||min?'已筛选':'筛选'),'filterJobs()','filter')+'</div>')+((q||shift||min||city!='全国')?btn('清除条件 ×','go(page)','badge'):'')+(list.map((i,j)=>page?'<section>'+entity(i,k,j+1)+'<p>'+data[i][k+9]+'</p><div class="sub">已入职 · 示例点评</div></section>':card(i)).join('')||'<section class="empty">暂无匹配结果 '+btn('查看全部','go(page)')+'</section>')+'</div><div class="side"><section><div class="row"><h3>'+(page==2?'中介':'工厂')+'口碑榜</h3>'+btn('全部 ›','go('+(page==2?2:1)+')')+'</div>'+(page==2?all.slice().sort((a,b)=>data[b][7]-data[a][7]).slice(0,4):top).map((i,j)=>entity(i,page==2?4:3,j+1)).join('')+'</section>'+rightsCard()+tools()+'</div></div>';localize(main);main.classList.toggle('directory',page===1||page===2)}
+function filterJobs(){modal('岗位筛选','<label>班次<select id="sh">'+opts(['不限','长白班','两班倒','坐班'],shift)+'</select></label><label>最低广告时薪（元）<select id="mn">'+opts([0,23,25,28,30],min)+'</select></label>'+btn('应用','shift=sh.value=="不限"?"" :sh.value;min=+mn.value;dlg.close();render()'.replaceAll('"',"'"),'primary wide'))}
+function terms(i){let d=data[i];return d[3]+' · '+d[0]+'\n对接中介：'+d[4]+'\n保底 '+(d[5]-3)+' 元/小时，月满 200 计薪小时另奖 3 元/小时，未满无奖励。每月 15 日发上月工资。\n'+d.slice(8,11).join(' · ')+'。'+(d.includes('包吃住')?'食宿免费。':'住宿自理。')+'\n待核对：签约主体、加班费、社保、离职结算。'}
+function job(i){let d=data[i];modal(d[0],'<div class="row"><b class="salary">'+d[5]+' 元/小时（含奖）</b>'+btn(S.fav.includes(i)?'已收藏':'收藏','fav('+i+')','badge')+'</div><p>'+d[1]+' · '+d[2]+'　'+d[11]+'</p><p class="note">'+terms(i)+'</p>'+btn('试算工资 ›','calc('+i+')')+entity(i,3)+entity(i,4)+'<div class="row">'+btn('投诉举报','report('+i+')')+btn('核对待遇','confirmPay('+i+')','badge')+btn('立即沟通','chat('+i+')','primary')+'</div>')}
+function fav(i){S.fav=S.fav.includes(i)?S.fav.filter(x=>x!=i):S.fav.concat(i);save();job(i);if(page==4)render()}
+function profile(i,k){let d=data[i];modal(d[k],'<div class="line">'+logo(i)+rate(d[k+3])+'<span class="green">'+(k==3?d[1]+d[2]:'模拟资质核验通过')+'</span></div><p class="note">'+(k==3?'每日 8 小时 · '+d[8]+' · '+d[9]+'\n工友反馈时薪 '+(d[5]-3)+'–'+d[5]+' 元（示例）':'模拟保证金 ¥50,000 · 已缴\n资质、保证金均为演示，不提供实际赔付。')+'</p><div class="row"><h3>工友点评</h3>'+btn('写点评','review('+i+','+k+')','badge')+'</div><p class="sub">区块链存证（拟上线）：工厂与中介评价的原始版本可核验，未经记录的修改可被发现。</p><div class="box"><small>匿名工友 · 已入职（模拟）</small><p>'+d[k+9]+'</p></div>'+S.reviews.filter(x=>x.i==i&&x.k==k).map(x=>'<div class="box">'+rate(x.r)+' <small>我的点评 · 未核验 · 仅本机</small><p data-user>'+esc(x.t)+'</p></div>').join('')+btn('查看岗位 · '+d[0]+' ›','job('+i+')','primary wide')+btn('投诉'+(k==3?'工厂':'中介'),'report('+i+','+k+')'))}
+function review(i,k){modal('点评 · '+data[i][k],'<form class="stack" onsubmit="event.preventDefault();postReview('+i+','+k+')"><label>综合评分<select id="score">'+opts([5,4,3,2,1],5)+'</select></label><label>亲身经历<textarea id="comment" required maxlength="600" rows="5" placeholder="'+(k==3?'工时、强度、车间、食宿、实发工资':'承诺是否兑现、收费、服务态度、纠纷处理')+'"></textarea></label><small>未核验 · 仅本机</small><button class="primary wide">保存本机点评</button></form>')}
+function postReview(i,k){let t=$('#comment').value.trim();if(!t)return;S.reviews.unshift({i,k,t,r:$('#score').value});save();profile(i,k);render()}
+function chat(i){let d=data[i];S.chat[i]??=[];save();modal(d[4]+' · 模拟聊天',btn(d[0]+' ›','job('+i+')')+'<div class="chat"><p class="note">你好，这个岗位含奖励每小时 '+d[5]+' 元。想了解哪项待遇？</p>'+S.chat[i].map(t=>'<p class="mine" data-user>'+esc(t)+'</p><p class="note">'+(/食|住|meals|housing/i.test(t)?d[10]=='包吃住'||d[9]=='包吃住'?'食宿免费。':'住宿自理，请确认具体费用。':/工资|薪|奖|pay|bonus/i.test(t)?terms(i):'模拟回复：请在入职前逐项核实书面待遇。')+'</p>').join('')+'</div><div class="flex">'+btn('工资怎么算？','send('+i+',this.textContent)','badge')+btn('食宿收费吗？','send('+i+',this.textContent)','badge')+'</div><form class="line" onsubmit="event.preventDefault();send('+i+',this.elements.msg.value)"><input class="grow" name="msg" required maxlength="300" placeholder="仅本机模拟"><button class="primary">发送</button></form><div class="row">'+btn('投诉举报','report('+i+')')+btn('核对待遇单 ›','confirmPay('+i+')')+'</div>');$('.chat').scrollTop=$('.chat').scrollHeight;render()}
+function send(i,t){if(t.trim())S.chat[i].push(t.trim());chat(i)}
+function confirmPay(i){modal('入职待遇核对单','<p class="note">'+terms(i)+'</p><label>补充记录<textarea id="memo" placeholder="例如：请进一步核实加班费"></textarea></label><small>本机草稿 · 未签署</small>'+btn('保存到我的待遇单','recordPay('+i+')','primary wide'))}
+function recordPay(i){S.terms.unshift({i,t:terms(i)+'\n'+$('#memo').value,date:new Date().toLocaleString()});save();render();records()}
+function records(){modal('我的待遇单',S.terms.map(x=>'<div class="box"><small>'+x.date+' · 未签署</small><p data-user>'+esc(x.t)+'</p>'+btn('反馈待遇不符','report('+x.i+')')+'</div>').join('')||'尚未保存待遇单')}
+function report(i,k=4){modal('投诉举报 · 模拟','<form class="stack" onsubmit="event.preventDefault();fileCase('+i+')"><label>反馈对象<select id="target">'+opts(data[i].slice(3,5),data[i][k])+'</select></label><label>问题类型<select id="issue">'+opts(['待遇不符','违规收费线索','虚假招聘','工作环境','其他'])+'</select></label><textarea id="reason" rows="4" required placeholder="描述经过，请勿输入个人信息"></textarea><button class="primary wide">生成本机投诉记录</button></form>')}
+function fileCase(i){S.cases.unshift({i,name:$('#target').value,type:$('#issue').value,t:$('#reason').value});save();render();rights()}
+const protection='通过平台签订的劳动合同可申请平台保障（演示）'
+function rightsCard(){
+ return '<section class="rights-card"><h3>'+I(2)+'权益中心</h3><p>'+protection+'</p><div class="flex">'+btn('提交投诉','chooseClaim()','primary')+btn('投诉进度','rights()')+'</div></section>'
+}
+function chooseClaim(){
+ const target=page===1?3:4
+ modal('选择投诉对象', '<label>反馈对象<select id="claim-target">'+all.map(i=>'<option value="'+i+'">'+data[i][target]+'</option>').join('')+'</select></label>'+btn('提交投诉',"report(Number(document.querySelector('#claim-target').value),"+target+")",'primary wide'))
+}
+function rights(){modal('权益中心','<p class="note">'+protection+'<br>提交材料 → 平台核实 → 双方申诉 → 复核与处理</p><h3>我的投诉</h3>'+(S.cases.map(x=>'<div class="box"><b>'+x.name+' · '+x.type+'</b><p data-user>'+esc(x.t)+'</p><small>本机记录 · 未提交</small></div>').join('')||'<p>暂无记录</p>')+btn('提交投诉','chooseClaim()','primary'))}
+function calc(i=0){modal('工资试算','<p>'+data[i][0]+' · 满 200 计薪小时享奖励</p>'+['保底时薪','每小时奖励','计薪小时','实际工作小时','总扣费（元）'].map((t,j)=>'<label>'+t+'<input type="number" min="0" step="any" class="num" oninput="sum()" value="'+[data[i][5]-3,3,200,200,0][j]+'"></label>').join('')+'<p id="out" class="note"></p><small>仅按输入项估算，未单独计算加班费及税费。</small>');sum()}
+function sum(){let a=Array.from(document.querySelectorAll('.num'),e=>e.valueAsNumber),[b,r,h,w,c]=a,m=(b+(h>=200?r:0))*h-c;$('#out').textContent=translate(a.every(x=>x>=0)&&w>0?'保底扣费后 '+(b*h-c).toFixed(2)+' 元\n按奖励条件预计 '+m.toFixed(2)+' 元 · 折合 '+(m/w).toFixed(2)+' 元/小时':'请检查输入，实际工时需大于零')}
+function check(){modal('招聘风险自查','<textarea rows="4" id="ad" placeholder="粘贴脱敏招聘文案">入职先交押金，满勤返费</textarea>'+btn('检查关键词','scan()','primary')+'<p id="risks" class="note">关键词自查</p>')}
+function scan(){$('#risks').textContent=translate([[/押金|先交|收费|转账|deposit|upfront|fee/i,'核实收费主体和用途，谨慎转账。'],[/押证|身份证|扣证|retain.*id/i,'确认是否扣留证件。'],[/返费|满勤|补贴|bonus|attendance|refund/i,'确认奖励门槛及离职结算。']].filter(x=>x[0].test($('#ad').value)).map(x=>x[1]).join('\n')||'未匹配已知关键词，仍需核实。')}
+function personal(){let ids=Object.keys(S.chat).reverse();if(!ids.length)ids=[0]
+main.innerHTML='<div class="grid"><div><section>'+(page==3?'<h2>消息</h2><p class="sub">模拟会话 · 不会发送给真实中介</p>'+ids.map(i=>btn(logo(i)+'<div class="grow"><b>'+data[i][4]+'</b><div class="sub">'+data[i][0]+' · '+(S.chat[i]?.length?'查看聊天记录':'咨询岗位待遇')+'</div></div>›','chat('+i+')','rank line')).join(''):'<h2>我的求职</h2><p class="sub">求职者 · 本机体验账号</p>'+btn('待遇单（未签署） · '+S.terms.length+'　›','records()','tool')+btn('投诉记录 · '+S.cases.length+'　›','rights()','tool')+btn('沟通过的岗位 · '+Object.keys(S.chat).length+'　›','go(3)','tool')+'<div class="box"><h3>我的点评 · '+S.reviews.length+'</h3>'+S.reviews.map(x=>btn(data[x.i][x.k]+'　'+rate(x.r),'profile('+x.i+','+x.k+')','tool')).join('')+'</div>')+'</section>'+(page==4?'<h3 style="margin:15px 0">收藏岗位 · '+S.fav.length+'</h3>'+S.fav.map(card).join(''):'')+'</div><div class="side">'+tools()+'</div></div>'}
+updateLanguage()
+render()
+</script></html>
+
